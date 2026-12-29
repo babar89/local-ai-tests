@@ -1,0 +1,258 @@
+Lines from Dory's server logs that show the loop setting, the memory and the thinking limit. Everything else was left out.
+"= 4" is the default in the model file, the "override" line is what we set.
+
+== dory-k1-128k-per_loop-perf.log
+0.00.622.617 I llama_model_loader: - kv  22:                            dory2.num_loops u32              = 4
+0.00.622.618 I llama_model_loader: - kv  24:              dory2.recurrent_kv_cache_mode str              = per_loop
+0.00.623.068 I validate_override: Using metadata override (  int) 'dory2.num_loops' = 0.00.623.068 I 1
+0.00.623.073 I validate_override: Using metadata override (  str) 'dory2.recurrent_kv_cache_mode' = 0.00.623.074 I per_loop
+0.23.937.713 I load_tensors: offloaded 53/53 layers to GPU
+0.23.937.718 I load_tensors:   CPU_Mapped model buffer size =   768.00 MiB
+0.23.937.719 I load_tensors:        CUDA0 model buffer size =  7086.19 MiB
+0.26.952.792 I llama_kv_cache:      CUDA0 KV buffer size =  3072.00 MiB
+0.26.953.856 I llama_memory_recurrent:      CUDA0 RS buffer size =    20.21 MiB
+0.27.971.902 I cmn  common_reaso: budget exhausted, forcing end sequence
+
+== dory-k1-64k-per_loop-jobs.log
+0.01.566.761 I llama_model_loader: - kv  22:                            dory2.num_loops u32              = 4
+0.01.566.762 I llama_model_loader: - kv  24:              dory2.recurrent_kv_cache_mode str              = per_loop
+0.01.566.941 I validate_override: Using metadata override (  int) 'dory2.num_loops' = 0.01.566.942 I 1
+0.01.566.946 I validate_override: Using metadata override (  str) 'dory2.recurrent_kv_cache_mode' = 0.01.566.947 I per_loop
+1.01.513.540 I load_tensors: offloaded 53/53 layers to GPU
+1.01.513.546 I load_tensors:   CPU_Mapped model buffer size =   768.00 MiB
+1.01.513.547 I load_tensors:        CUDA0 model buffer size =  7086.19 MiB
+1.04.233.492 I llama_kv_cache:      CUDA0 KV buffer size =  1536.00 MiB
+1.04.234.588 I llama_memory_recurrent:      CUDA0 RS buffer size =    20.21 MiB
+2.45.317.354 I cmn  common_reaso: budget exhausted, forcing end sequence
+4.26.421.815 I cmn  common_reaso: budget exhausted, forcing end sequence
+13.21.342.984 I cmn  common_reaso: budget exhausted, forcing end sequence
+
+== dory-k2-128k-last_loop-perf.log
+0.00.622.986 I llama_model_loader: - kv  22:                            dory2.num_loops u32              = 4
+0.00.622.986 I llama_model_loader: - kv  24:              dory2.recurrent_kv_cache_mode str              = per_loop
+0.00.623.267 I validate_override: Using metadata override (  int) 'dory2.num_loops' = 0.00.623.267 I 2
+0.00.623.272 I validate_override: Using metadata override (  str) 'dory2.recurrent_kv_cache_mode' = 0.00.623.272 I last_loop
+0.22.267.745 I load_tensors: offloaded 53/53 layers to GPU
+0.22.267.751 I load_tensors:   CPU_Mapped model buffer size =   768.00 MiB
+0.22.267.751 I load_tensors:        CUDA0 model buffer size =  7086.19 MiB
+0.24.514.357 I llama_kv_cache:      CUDA0 KV buffer size =  3072.00 MiB
+0.24.515.539 I llama_memory_recurrent:      CUDA0 RS buffer size =    29.88 MiB
+0.25.922.463 I cmn  common_reaso: budget exhausted, forcing end sequence
+
+== dory-k2-128k-per_loop-perf.log
+0.00.645.829 I llama_model_loader: - kv  22:                            dory2.num_loops u32              = 4
+0.00.645.830 I llama_model_loader: - kv  24:              dory2.recurrent_kv_cache_mode str              = per_loop
+0.00.646.086 I validate_override: Using metadata override (  int) 'dory2.num_loops' = 0.00.646.086 I 2
+0.00.646.091 I validate_override: Using metadata override (  str) 'dory2.recurrent_kv_cache_mode' = 0.00.646.091 I per_loop
+0.22.680.966 I load_tensors: offloaded 53/53 layers to GPU
+0.22.680.971 I load_tensors:   CPU_Mapped model buffer size =   768.00 MiB
+0.22.680.972 I load_tensors:        CUDA0 model buffer size =  7086.19 MiB
+0.24.583.424 I llama_kv_cache:      CUDA0 KV buffer size =  4608.00 MiB
+0.24.584.720 I llama_memory_recurrent:      CUDA0 RS buffer size =    29.88 MiB
+0.25.621.048 I cmn  common_reaso: budget exhausted, forcing end sequence
+
+== dory-k2-256k-per_loop-fit.log
+0.00.787.350 I llama_model_loader: - kv  22:                            dory2.num_loops u32              = 4
+0.00.787.351 I llama_model_loader: - kv  24:              dory2.recurrent_kv_cache_mode str              = per_loop
+0.00.787.616 I validate_override: Using metadata override (  int) 'dory2.num_loops' = 0.00.787.616 I 2
+0.00.787.622 I validate_override: Using metadata override (  str) 'dory2.recurrent_kv_cache_mode' = 0.00.787.622 I per_loop
+0.24.148.450 I load_tensors: offloaded 53/53 layers to GPU
+0.24.148.454 I load_tensors:   CPU_Mapped model buffer size =   768.00 MiB
+0.24.148.455 I load_tensors:        CUDA0 model buffer size =  7086.19 MiB
+0.26.531.900 I llama_kv_cache:      CUDA0 KV buffer size =  9216.00 MiB
+0.26.538.513 I llama_memory_recurrent:      CUDA0 RS buffer size =    29.88 MiB
+0.37.413.725 I cmn  common_reaso: budget exhausted, forcing end sequence
+
+== dory-k2-32k-last_loop-perf.log
+0.01.442.565 I llama_model_loader: - kv  22:                            dory2.num_loops u32              = 4
+0.01.442.566 I llama_model_loader: - kv  24:              dory2.recurrent_kv_cache_mode str              = per_loop
+0.01.442.993 I validate_override: Using metadata override (  int) 'dory2.num_loops' = 0.01.442.993 I 2
+0.01.442.998 I validate_override: Using metadata override (  str) 'dory2.recurrent_kv_cache_mode' = 0.01.442.998 I last_loop
+1.05.844.980 I load_tensors: offloaded 53/53 layers to GPU
+1.05.844.985 I load_tensors:   CPU_Mapped model buffer size =   768.00 MiB
+1.05.844.986 I load_tensors:        CUDA0 model buffer size =  7086.19 MiB
+1.07.891.344 I llama_kv_cache:      CUDA0 KV buffer size =   768.00 MiB
+1.07.892.375 I llama_memory_recurrent:      CUDA0 RS buffer size =    29.88 MiB
+1.08.890.239 I cmn  common_reaso: budget exhausted, forcing end sequence
+
+== dory-k2-64k-per_loop-jobs.log
+0.00.795.883 I llama_model_loader: - kv  22:                            dory2.num_loops u32              = 4
+0.00.795.883 I llama_model_loader: - kv  24:              dory2.recurrent_kv_cache_mode str              = per_loop
+0.00.796.306 I validate_override: Using metadata override (  int) 'dory2.num_loops' = 0.00.796.306 I 2
+0.00.796.310 I validate_override: Using metadata override (  str) 'dory2.recurrent_kv_cache_mode' = 0.00.796.310 I per_loop
+0.23.056.605 I load_tensors: offloaded 53/53 layers to GPU
+0.23.056.610 I load_tensors:   CPU_Mapped model buffer size =   768.00 MiB
+0.23.056.610 I load_tensors:        CUDA0 model buffer size =  7086.19 MiB
+0.24.839.221 I llama_kv_cache:      CUDA0 KV buffer size =  2304.00 MiB
+0.24.840.629 I llama_memory_recurrent:      CUDA0 RS buffer size =    29.88 MiB
+
+== dory-k4-128k-last_loop-perf.log
+0.00.590.335 I llama_model_loader: - kv  22:                            dory2.num_loops u32              = 4
+0.00.590.336 I llama_model_loader: - kv  24:              dory2.recurrent_kv_cache_mode str              = per_loop
+0.00.590.557 I validate_override: Using metadata override (  int) 'dory2.num_loops' = 0.00.590.557 I 4
+0.00.590.562 I validate_override: Using metadata override (  str) 'dory2.recurrent_kv_cache_mode' = 0.00.590.562 I last_loop
+0.22.826.679 I load_tensors: offloaded 53/53 layers to GPU
+0.22.826.684 I load_tensors:   CPU_Mapped model buffer size =   768.00 MiB
+0.22.826.685 I load_tensors:        CUDA0 model buffer size =  7086.19 MiB
+0.24.738.904 I llama_kv_cache:      CUDA0 KV buffer size =  3072.00 MiB
+0.24.740.095 I llama_memory_recurrent:      CUDA0 RS buffer size =    49.22 MiB
+0.26.109.488 I cmn  common_reaso: budget exhausted, forcing end sequence
+
+== dory-k4-128k-per_loop-perf.log
+0.00.597.034 I llama_model_loader: - kv  22:                            dory2.num_loops u32              = 4
+0.00.597.034 I llama_model_loader: - kv  24:              dory2.recurrent_kv_cache_mode str              = per_loop
+0.00.597.255 I validate_override: Using metadata override (  int) 'dory2.num_loops' = 0.00.597.255 I 4
+0.00.597.260 I validate_override: Using metadata override (  str) 'dory2.recurrent_kv_cache_mode' = 0.00.597.261 I per_loop
+0.21.943.667 I load_tensors: offloaded 53/53 layers to GPU
+0.21.943.673 I load_tensors:   CPU_Mapped model buffer size =   768.00 MiB
+0.21.943.674 I load_tensors:        CUDA0 model buffer size =  7086.19 MiB
+0.23.801.110 I llama_kv_cache:      CUDA0 KV buffer size =  7680.00 MiB
+0.23.802.348 I llama_memory_recurrent:      CUDA0 RS buffer size =    49.22 MiB
+0.25.435.094 I cmn  common_reaso: budget exhausted, forcing end sequence
+
+== dory-k4-256k-last_loop-fit.log
+0.00.955.781 I llama_model_loader: - kv  22:                            dory2.num_loops u32              = 4
+0.00.955.782 I llama_model_loader: - kv  24:              dory2.recurrent_kv_cache_mode str              = per_loop
+0.00.955.968 I validate_override: Using metadata override (  int) 'dory2.num_loops' = 0.00.955.968 I 4
+0.00.955.973 I validate_override: Using metadata override (  str) 'dory2.recurrent_kv_cache_mode' = 0.00.955.974 I last_loop
+0.22.761.819 I load_tensors: offloaded 53/53 layers to GPU
+0.22.761.824 I load_tensors:   CPU_Mapped model buffer size =   768.00 MiB
+0.22.761.825 I load_tensors:        CUDA0 model buffer size =  7086.19 MiB
+0.24.641.718 I llama_kv_cache:      CUDA0 KV buffer size =  6144.00 MiB
+0.24.643.183 I llama_memory_recurrent:      CUDA0 RS buffer size =    49.22 MiB
+0.26.628.827 I cmn  common_reaso: budget exhausted, forcing end sequence
+
+== dory-k4-32k-last_loop-perf.log
+0.00.652.607 I llama_model_loader: - kv  22:                            dory2.num_loops u32              = 4
+0.00.652.608 I llama_model_loader: - kv  24:              dory2.recurrent_kv_cache_mode str              = per_loop
+0.00.652.821 I validate_override: Using metadata override (  int) 'dory2.num_loops' = 0.00.652.822 I 4
+0.00.652.827 I validate_override: Using metadata override (  str) 'dory2.recurrent_kv_cache_mode' = 0.00.652.827 I last_loop
+0.23.138.902 I load_tensors: offloaded 53/53 layers to GPU
+0.23.138.906 I load_tensors:   CPU_Mapped model buffer size =   768.00 MiB
+0.23.138.907 I load_tensors:        CUDA0 model buffer size =  7086.19 MiB
+0.25.556.205 I llama_kv_cache:      CUDA0 KV buffer size =   768.00 MiB
+0.25.557.380 I llama_memory_recurrent:      CUDA0 RS buffer size =    49.22 MiB
+0.27.191.684 I cmn  common_reaso: budget exhausted, forcing end sequence
+
+== dory-k4-64k-per_loop-jobs.log
+0.01.531.673 I llama_model_loader: - kv  22:                            dory2.num_loops u32              = 4
+0.01.531.674 I llama_model_loader: - kv  24:              dory2.recurrent_kv_cache_mode str              = per_loop
+0.01.531.940 I validate_override: Using metadata override (  int) 'dory2.num_loops' = 0.01.531.940 I 4
+0.01.531.946 I validate_override: Using metadata override (  str) 'dory2.recurrent_kv_cache_mode' = 0.01.531.946 I per_loop
+0.58.751.613 I load_tensors: offloaded 53/53 layers to GPU
+0.58.751.618 I load_tensors:   CPU_Mapped model buffer size =   768.00 MiB
+0.58.751.619 I load_tensors:        CUDA0 model buffer size =  7086.19 MiB
+1.01.065.476 I llama_kv_cache:      CUDA0 KV buffer size =  3840.00 MiB
+1.01.067.078 I llama_memory_recurrent:      CUDA0 RS buffer size =    49.22 MiB
+7.42.909.868 I cmn  common_reaso: budget exhausted, forcing end sequence
+20.26.190.290 I cmn  common_reaso: budget exhausted, forcing end sequence
+24.03.906.844 I cmn  common_reaso: budget exhausted, forcing end sequence
+
+== dory-k1-32k-per_loop-quick.log
+0.01.713.062 I llama_model_loader: - kv  22:                            dory2.num_loops u32              = 4
+0.01.713.062 I llama_model_loader: - kv  24:              dory2.recurrent_kv_cache_mode str              = per_loop
+0.01.713.278 I validate_override: Using metadata override (  int) 'dory2.num_loops' = 0.01.713.278 I 1
+0.01.713.283 I validate_override: Using metadata override (  str) 'dory2.recurrent_kv_cache_mode' = 0.01.713.283 I per_loop
+1.15.186.696 I load_tensors: offloaded 53/53 layers to GPU
+1.15.186.700 I load_tensors:   CPU_Mapped model buffer size =   768.00 MiB
+1.15.186.701 I load_tensors:        CUDA0 model buffer size =  7086.19 MiB
+1.17.641.597 I llama_kv_cache:      CUDA0 KV buffer size =   768.00 MiB
+1.17.642.388 I llama_memory_recurrent:      CUDA0 RS buffer size =    20.21 MiB
+3.13.865.009 I cmn  common_reaso: budget exhausted, forcing end sequence
+
+== dory-k2-32k-per_loop-quick.log
+0.00.834.926 I llama_model_loader: - kv  22:                            dory2.num_loops u32              = 4
+0.00.834.927 I llama_model_loader: - kv  24:              dory2.recurrent_kv_cache_mode str              = per_loop
+0.00.835.195 I validate_override: Using metadata override (  int) 'dory2.num_loops' = 0.00.835.195 I 2
+0.00.835.201 I validate_override: Using metadata override (  str) 'dory2.recurrent_kv_cache_mode' = 0.00.835.201 I per_loop
+0.25.777.502 I load_tensors: offloaded 53/53 layers to GPU
+0.25.777.506 I load_tensors:   CPU_Mapped model buffer size =   768.00 MiB
+0.25.777.507 I load_tensors:        CUDA0 model buffer size =  7086.19 MiB
+0.29.428.226 I llama_kv_cache:      CUDA0 KV buffer size =  1152.00 MiB
+0.29.429.382 I llama_memory_recurrent:      CUDA0 RS buffer size =    29.88 MiB
+2.20.822.274 I cmn  common_reaso: budget exhausted, forcing end sequence
+
+== dory-k4-32k-per_loop-quick.log
+0.01.519.592 I llama_model_loader: - kv  22:                            dory2.num_loops u32              = 4
+0.01.519.592 I llama_model_loader: - kv  24:              dory2.recurrent_kv_cache_mode str              = per_loop
+0.01.519.867 I validate_override: Using metadata override (  int) 'dory2.num_loops' = 0.01.519.867 I 4
+0.01.519.872 I validate_override: Using metadata override (  str) 'dory2.recurrent_kv_cache_mode' = 0.01.519.872 I per_loop
+0.26.341.290 I load_tensors: offloaded 53/53 layers to GPU
+0.26.341.295 I load_tensors:   CPU_Mapped model buffer size =   768.00 MiB
+0.26.341.296 I load_tensors:        CUDA0 model buffer size =  7086.19 MiB
+0.28.129.264 I llama_kv_cache:      CUDA0 KV buffer size =  1920.00 MiB
+0.28.130.739 I llama_memory_recurrent:      CUDA0 RS buffer size =    49.22 MiB
+5.00.968.967 I cmn  common_reaso: budget exhausted, forcing end sequence
+
+== coffee shop, 2 loops, limit 8,192 (from day 2 of game 1: the server was restarted after day 1 and the log started again)
+0.00.680.698 I llama_model_loader: - kv  22:                            dory2.num_loops u32              = 4
+0.00.680.699 I llama_model_loader: - kv  24:              dory2.recurrent_kv_cache_mode str              = per_loop
+0.00.680.960 I validate_override: Using metadata override (  int) 'dory2.num_loops' = 0.00.680.960 I 2
+0.00.681.072 I validate_override: Using metadata override (  str) 'dory2.recurrent_kv_cache_mode' = 0.00.681.073 I per_loop
+0.21.128.272 I load_tensors: offloaded 53/53 layers to GPU
+0.21.128.278 I load_tensors:   CPU_Mapped model buffer size =   768.00 MiB
+0.21.128.278 I load_tensors:        CUDA0 model buffer size =  7086.19 MiB
+0.22.939.851 I llama_kv_cache:      CUDA0 KV buffer size =  1152.00 MiB
+0.22.940.979 I llama_memory_recurrent:      CUDA0 RS buffer size =    29.88 MiB
+2.42.272.647 I cmn  common_reaso: budget exhausted, forcing end sequence
+8.45.168.586 I cmn  common_reaso: budget exhausted, forcing end sequence
+13.20.911.659 I cmn  common_reaso: budget exhausted, forcing end sequence
+15.40.512.249 I cmn  common_reaso: budget exhausted, forcing end sequence
+18.00.147.613 I cmn  common_reaso: budget exhausted, forcing end sequence
+28.51.308.113 I cmn  common_reaso: budget exhausted, forcing end sequence
+31.11.484.733 I cmn  common_reaso: budget exhausted, forcing end sequence
+33.30.903.432 I cmn  common_reaso: budget exhausted, forcing end sequence
+35.50.215.061 I cmn  common_reaso: budget exhausted, forcing end sequence
+38.09.981.278 I cmn  common_reaso: budget exhausted, forcing end sequence
+48.45.962.362 I cmn  common_reaso: budget exhausted, forcing end sequence
+51.05.026.891 I cmn  common_reaso: budget exhausted, forcing end sequence
+53.24.885.337 I cmn  common_reaso: budget exhausted, forcing end sequence
+55.44.859.299 I cmn  common_reaso: budget exhausted, forcing end sequence
+59.59.664.797 I cmn  common_reaso: budget exhausted, forcing end sequence
+62.20.194.793 I cmn  common_reaso: budget exhausted, forcing end sequence
+64.40.320.234 I cmn  common_reaso: budget exhausted, forcing end sequence
+67.00.958.373 I cmn  common_reaso: budget exhausted, forcing end sequence
+73.03.433.496 I cmn  common_reaso: budget exhausted, forcing end sequence
+75.23.987.832 I cmn  common_reaso: budget exhausted, forcing end sequence
+
+== coffee shop, 4 loops, limit 8,192
+0.00.835.426 I llama_model_loader: - kv  22:                            dory2.num_loops u32              = 4
+0.00.835.427 I llama_model_loader: - kv  24:              dory2.recurrent_kv_cache_mode str              = per_loop
+0.00.835.707 I validate_override: Using metadata override (  int) 'dory2.num_loops' = 0.00.835.707 I 4
+0.00.835.711 I validate_override: Using metadata override (  str) 'dory2.recurrent_kv_cache_mode' = 0.00.835.712 I per_loop
+1.12.924.524 I load_tensors: offloaded 53/53 layers to GPU
+1.12.924.528 I load_tensors:   CPU_Mapped model buffer size =   768.00 MiB
+1.12.924.528 I load_tensors:        CUDA0 model buffer size =  7086.19 MiB
+1.14.763.348 I llama_kv_cache:      CUDA0 KV buffer size =  1920.00 MiB
+1.14.764.537 I llama_memory_recurrent:      CUDA0 RS buffer size =    49.22 MiB
+5.59.518.753 I cmn  common_reaso: budget exhausted, forcing end sequence
+14.39.901.611 I cmn  common_reaso: budget exhausted, forcing end sequence
+
+== coffee shop, 2 loops, limit 2,048
+0.01.615.806 I llama_model_loader: - kv  22:                            dory2.num_loops u32              = 4
+0.01.615.808 I llama_model_loader: - kv  24:              dory2.recurrent_kv_cache_mode str              = per_loop
+0.01.616.040 I validate_override: Using metadata override (  int) 'dory2.num_loops' = 0.01.616.041 I 2
+0.01.616.046 I validate_override: Using metadata override (  str) 'dory2.recurrent_kv_cache_mode' = 0.01.616.046 I per_loop
+1.20.705.733 I load_tensors: offloaded 53/53 layers to GPU
+1.20.705.737 I load_tensors:   CPU_Mapped model buffer size =   768.00 MiB
+1.20.705.738 I load_tensors:        CUDA0 model buffer size =  7086.19 MiB
+1.22.457.865 I llama_kv_cache:      CUDA0 KV buffer size =  1152.00 MiB
+1.22.458.983 I llama_memory_recurrent:      CUDA0 RS buffer size =    29.88 MiB
+1.58.771.804 I cmn  common_reaso: budget exhausted, forcing end sequence
+2.34.369.129 I cmn  common_reaso: budget exhausted, forcing end sequence
+3.10.812.992 I cmn  common_reaso: budget exhausted, forcing end sequence
+3.47.332.934 I cmn  common_reaso: budget exhausted, forcing end sequence
+4.23.124.657 I cmn  common_reaso: budget exhausted, forcing end sequence
+4.58.726.605 I cmn  common_reaso: budget exhausted, forcing end sequence
+5.34.655.795 I cmn  common_reaso: budget exhausted, forcing end sequence
+6.10.683.760 I cmn  common_reaso: budget exhausted, forcing end sequence
+6.46.610.127 I cmn  common_reaso: budget exhausted, forcing end sequence
+7.22.684.239 I cmn  common_reaso: budget exhausted, forcing end sequence
+7.58.333.308 I cmn  common_reaso: budget exhausted, forcing end sequence
+8.34.334.484 I cmn  common_reaso: budget exhausted, forcing end sequence
+9.10.409.969 I cmn  common_reaso: budget exhausted, forcing end sequence
+9.46.164.497 I cmn  common_reaso: budget exhausted, forcing end sequence
+10.22.240.562 I cmn  common_reaso: budget exhausted, forcing end sequence
+10.58.391.642 I cmn  common_reaso: budget exhausted, forcing end sequence
+11.34.158.683 I cmn  common_reaso: budget exhausted, forcing end sequence
+12.10.409.563 I cmn  common_reaso: budget exhausted, forcing end sequence

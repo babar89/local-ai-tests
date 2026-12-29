@@ -1,0 +1,62 @@
+{
+ "job|dory-k1|rules|1|main": {
+  "usable": "no",
+  "why": "Broken lines: \"S return is the community hub\", \"D allies welcome all gardeners again!\"",
+  "by": "read by Claude, one standard for all: could you hang it up without editing it"
+ },
+ "job|dory-k1|rules|2|main": {
+  "usable": "no",
+  "why": "Loose letters and broken lines: \"N eager neighbors greet today everywhere\", \"R soon kids play 7!\"",
+  "by": "read by Claude, one standard for all: could you hang it up without editing it"
+ },
+ "job|dory-k1|rules|3|main": {
+  "usable": "no",
+  "why": "\"Local students love library cake now\", \"Everyone wants very sweet cake 2!\"",
+  "by": "read by Claude, one standard for all: could you hang it up without editing it"
+ },
+ "job|dory-k2|rules|1|main": {
+  "usable": "no",
+  "why": "\"Tool needed for today gathered\", \"Lost mud toolbox held today\"",
+  "by": "read by Claude, one standard for all: could you hang it up without editing it"
+ },
+ "job|dory-k2|rules|2|main": {
+  "usable": "no",
+  "why": "Every line starts with a loose letter: \"N summer sun smiles bloom today\"",
+  "by": "read by Claude, one standard for all: could you hang it up without editing it"
+ },
+ "job|dory-k2|rules|3|main": {
+  "usable": "partly",
+  "why": "Most lines read fine, the last one is broken: \"Especially bring home a 2 slice!\"",
+  "by": "read by Claude, one standard for all: could you hang it up without editing it"
+ },
+ "job|dory-k4|rules|1|main": {
+  "usable": "no",
+  "why": "\"Oops 3 tools are ready\", \"Lovers like mud and plant nurture\"",
+  "by": "read by Claude, one standard for all: could you hang it up without editing it"
+ },
+ "job|dory-k4|rules|2|main": {
+  "usable": "no",
+  "why": "Every line starts with a loose letter, and it ends \"join the fun and have a great!\"",
+  "by": "read by Claude, one standard for all: could you hang it up without editing it"
+ },
+ "job|dory-k4|rules|3|main": {
+  "usable": "partly",
+  "why": "Most lines read fine, the last one is broken: \"Enjoy buying now at home today 2!\"",
+  "by": "read by Claude, one standard for all: could you hang it up without editing it"
+ },
+ "job|qwen4|rules|1|main": {
+  "usable": "yes",
+  "why": "Reads like a real sign, but spells TOOLSHER",
+  "by": "read by Claude, one standard for all: could you hang it up without editing it"
+ },
+ "job|qwen4|rules|2|main": {
+  "usable": "yes",
+  "why": "Reads like a real note",
+  "by": "read by Claude, one standard for all: could you hang it up without editing it"
+ },
+ "job|qwen4|rules|3|main": {
+  "usable": "yes",
+  "why": "Reads like a real poster",
+  "by": "read by Claude, one standard for all: could you hang it up without editing it"
+ }
+}

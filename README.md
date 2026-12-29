@@ -1,0 +1,11 @@
+# Local AI tests
+
+Test results from the [Babar Islam](https://youtu.be/nASBxWBrJFs) YouTube channel, where I run AI models on my own PC with a 16 GB graphics card.
+
+Each video has its own folder with the prompts, the code, the models' answers and the numbers.
+
+| Folder | Video | What was tested |
+|---|---|---|
+| [ep05-coffee-shop](ep05-coffee-shop) | [Can Nvidia's Dory 4B Really Replace Qwen4 35B?](https://youtu.be/nASBxWBrJFs) | Two AIs each run a coffee shop for 14 days |
+
+Found a mistake? Open an issue.

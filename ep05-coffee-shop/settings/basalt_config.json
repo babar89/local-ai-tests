@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "models": [
+    {
+      "alias": "Qwen4-35B-A3B",
+      "model": "<folder of the model>/Qwen4-35B-A3B-NVFP4.basalt",
+      "gpu": "0",
+      "kv": "int8",
+      "max-context": 262144,
+      "max-running": 1,
+      "fit-max-tokens": true,
+      "vision": "dynamic",
+      "ram-reserve-mib": 3072,
+      "checkpoint-pool-mib": 1024
+    }
+  ],
+  "engine": {
+    "spec": 8
+  },
+  "server": {
+    "host": "127.0.0.1",
+    "port": 8080,
+    "lazy": true
+  }
+}
