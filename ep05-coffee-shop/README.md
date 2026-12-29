@@ -1,6 +1,6 @@
 # Dory 4B against Qwen4 35B: all test results
 
-These are the files behind the video "Can Nvidia's Dory 4B Really Replace Qwen4 35B?". You can check every number yourself, or let your own AI do it: see [ASK-YOUR-AI.md](ASK-YOUR-AI.md).
+These are the files behind the video "I Let Two AIs Run My Coffee Shop (Dory 4B vs Qwen4 35B)". You can check every number yourself, or let your own AI do it: see [ASK-YOUR-AI.md](ASK-YOUR-AI.md).
 
 **The main test:** each model runs a small coffee shop in a game for 14 days. It sets the price, orders stock, hires helpers and answers messages. A script with fixed rules works out what happens. No AI gives points.
 
